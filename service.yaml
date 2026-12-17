@@ -14,5 +14,5 @@ spec:
     - name: http
       port: 4499
       targetPort: 4499
-      nodePort: 30080
+      nodePort: 30081
       protocol: TCP
