@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: wisecow
-          image: wisecow:v1
+          image: ghcr.io/eshan-07/wisecow:latest
           imagePullPolicy: IfNotPresent
 
           ports:
