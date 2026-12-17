@@ -1,0 +1,10 @@
+# TLS certificate and private key
+tls.crt
+tls.key
+
+# Temporary application file
+response
+
+# Environment files
+.env
+.env.*
